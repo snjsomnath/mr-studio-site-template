@@ -58,7 +58,7 @@ update first, and when both changed it lets you keep yours as a separate table o
 repository's. Make a table on one computer; the others press Update. Git must be installed there, and Git LFS for LFS files.
 
 For a private repository (keep it private: GitLab picks Internal by itself), paste an access token
-in the same window, or later with **Sign in…** on the table's card (MR Studio 0.71 or later). The app keeps it in the
+in the same window, or later with **Sign in…** on the table's card. The app keeps it in the
 computer's keychain, never in the table. A read-only token is enough on the studio computer.
 Git's own sign-in (Git Credential Manager, an SSH key) works too. The guide
 [Keep a table on GitHub or GitLab](https://github.com/snjsomnath/mr-studio/blob/main/docs/guide/12-git.md)
